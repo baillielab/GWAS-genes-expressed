@@ -1,0 +1,18 @@
+tissue,perturbation
+Skin,Uncultured
+Skin,LPS 5 µg/mL
+Skin,Dexamethasone 5 µM
+Skin,IL-1B 50 ng/mL
+Skin,IFN-G 10 ng/mL
+Skin,Hypoxia 24 hours
+Lung,Uncultured
+Lung,LPS 5 µg/mL
+Lung,Dexamethasone 5 µM
+Lung,IFN-G 10 ng/mL
+Lung,IL-1B 50 ng/mL
+Lung,Hypoxia 24 hours
+Brain,Uncultured
+Brain,LPS 5 µg/mL
+Brain,Hypoxia 24 hours
+Brain,IFN-G 10 ng/mL
+Brain,Dexamethasone 5 µM
