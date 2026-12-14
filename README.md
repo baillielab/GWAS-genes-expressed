@@ -1,4 +1,4 @@
-# Human-written sumary of gwas-exp-enrichment
+# Human-written sumary of GWAS-genes-expressed
 
 In which [tissue-perturbation-cell type contexts] are [GWAS genes] over-represented? The answer ranks contexts within each disease group, and decides which tissue-perturbations are tested next in real experiments.
 
